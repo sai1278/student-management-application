@@ -1,0 +1,188 @@
+/* ========== TABLE CONTAINER ========== */
+.table-container {
+  background: var(--bg-white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-color);
+  animation: slideUp 0.4s ease;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========== TABLE STYLES ========== */
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.students-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: var(--bg-white);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.students-table th {
+  padding: var(--spacing-lg);
+  text-align: left;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.students-table tbody tr {
+  border-bottom: 1px solid var(--border-color);
+  transition: all var(--transition-base);
+  background: var(--bg-white);
+}
+
+.students-table tbody tr:hover {
+  background: linear-gradient(90deg, rgba(102, 126, 234, 0.03) 0%, rgba(118, 75, 162, 0.03) 100%);
+  box-shadow: inset 0 0 0 1px var(--border-color);
+}
+
+.students-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.students-table td {
+  padding: var(--spacing-lg);
+  color: var(--text-primary);
+  vertical-align: middle;
+}
+
+/* ========== TABLE COLUMNS ========== */
+.col-name {
+  font-weight: var(--font-weight-semibold);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 1.05rem;
+}
+
+.col-email {
+  word-break: break-word;
+  max-width: 300px;
+  color: var(--text-secondary);
+  font-family: var(--font-family-mono);
+  font-size: 0.9rem;
+}
+
+.col-age {
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+}
+
+.col-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  justify-content: flex-end;
+}
+
+/* ========== ACTION BUTTONS ========== */
+.btn-action {
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: 0.85rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  font-weight: var(--font-weight-semibold);
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-action::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: left var(--transition-fast);
+}
+
+.btn-action:hover::before {
+  left: 100%;
+}
+
+.btn-edit {
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  color: var(--bg-white);
+  box-shadow: var(--shadow-sm);
+  border: none;
+}
+
+.btn-edit:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #0c3498 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(33, 150, 243, 0.3);
+}
+
+.btn-delete {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: var(--bg-white);
+  box-shadow: var(--shadow-sm);
+  border: none;
+}
+
+.btn-delete:hover {
+  background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(255, 152, 0, 0.3);
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 1024px) {
+  .col-email {
+    max-width: 200px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .students-table {
+    font-size: 0.85rem;
+  }
+
+  .students-table th,
+  .students-table td {
+    padding: var(--spacing-md) var(--spacing-sm);
+  }
+
+  .col-actions {
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+
+  .btn-action {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .col-email {
+    max-width: 150px;
+    font-size: 0.8rem;
+  }
+}
