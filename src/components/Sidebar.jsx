@@ -5,6 +5,7 @@ const Sidebar = ({ currentPage, setCurrentPage }) => {
   const [isExpanded, setIsExpanded] = useState(true);
 
   const menuItems = [
+    { id: 'home', label: 'Home', icon: '🏠' },
     { id: 'dashboard', label: 'Dashboard', icon: '📊' },
     { id: 'students', label: 'Students', icon: '👨‍🎓' },
     { id: 'teachers', label: 'Teachers', icon: '👨‍🏫' },

@@ -1,0 +1,140 @@
+.recent-activity-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid #e0e6ed;
+}
+
+.activity-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2d3748;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #f0f4ff;
+}
+
+.activity-timeline {
+  position: relative;
+  padding: 1rem 0;
+}
+
+.activity-timeline::before {
+  content: '';
+  position: absolute;
+  left: 19px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+  opacity: 0.3;
+}
+
+.activity-item {
+  display: flex;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.activity-item:last-child {
+  margin-bottom: 0;
+}
+
+.activity-marker {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.2);
+  border: 3px solid white;
+  position: relative;
+  z-index: 1;
+  color: white;
+  font-weight: 600;
+}
+
+.activity-content {
+  flex: 1;
+  padding-top: 0.25rem;
+}
+
+.activity-title-text {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #2d3748;
+}
+
+.activity-description {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.875rem;
+  color: #718096;
+}
+
+.activity-time {
+  margin: 0.5rem 0 0 0;
+  font-size: 0.8rem;
+  color: #cbd5e0;
+  font-weight: 500;
+}
+
+.activity-footer {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e0e6ed;
+}
+
+.view-all-btn {
+  background: white;
+  color: #667eea;
+  border: 2px solid #667eea;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  width: 100%;
+}
+
+.view-all-btn:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(102, 126, 234, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .recent-activity-card {
+    padding: 1.25rem;
+  }
+
+  .activity-title {
+    font-size: 1.1rem;
+  }
+
+  .activity-timeline::before {
+    left: 15px;
+  }
+
+  .activity-marker {
+    width: 32px;
+    height: 32px;
+    font-size: 1rem;
+  }
+
+  .activity-title-text {
+    font-size: 0.9rem;
+  }
+
+  .activity-description {
+    font-size: 0.8rem;
+  }
+}

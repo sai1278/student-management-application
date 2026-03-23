@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import './App.css';
 import Sidebar from './components/Sidebar';
+import Home from './pages/Home/Home';
 import Dashboard from './pages/Dashboard';
 import StudentTable from './components/StudentTable';
 import StudentForm from './components/StudentForm';
@@ -14,7 +15,7 @@ function App() {
   const [editingStudent, setEditingStudent] = useState(null);
   const [deleteConfirm, setDeleteConfirm] = useState(null);
   const [searchTerm, setSearchTerm] = useState('');
-  const [currentPage, setCurrentPage] = useState('dashboard');
+  const [currentPage, setCurrentPage] = useState('home');
 
   // Simulated initial data
   useEffect(() => {
@@ -80,6 +81,10 @@ function App() {
       <Sidebar currentPage={currentPage} setCurrentPage={setCurrentPage} />
       
       <main className="app-main-content">
+        {currentPage === 'home' && (
+          <Home />
+        )}
+
         {currentPage === 'dashboard' && (
           <Dashboard students={students} />
         )}

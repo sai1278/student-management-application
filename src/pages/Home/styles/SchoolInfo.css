@@ -1,0 +1,135 @@
+.school-info-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid #e0e6ed;
+}
+
+.info-header {
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f0f4ff;
+}
+
+.info-header h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2d3748;
+}
+
+.info-section {
+  margin: 1.5rem 0;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e0e6ed;
+}
+
+.info-section:last-child {
+  border-bottom: none;
+}
+
+.section-title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #2d3748;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.info-text {
+  margin: 0.5rem 0 0 0;
+  font-size: 0.95rem;
+  color: #4a5568;
+  line-height: 1.6;
+}
+
+.info-text:first-of-type {
+  margin-top: 0;
+}
+
+.stats-mini {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.mini-stat {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 0.75rem;
+  text-align: center;
+  border: 1px solid #e0e6ed;
+}
+
+.mini-stat-value {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.mini-stat-label {
+  display: block;
+  font-size: 0.8rem;
+  color: #718096;
+  margin-top: 0.25rem;
+  font-weight: 600;
+}
+
+.info-footer {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e0e6ed;
+}
+
+.edit-info-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  width: 100%;
+}
+
+.edit-info-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(102, 126, 234, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .school-info-card {
+    padding: 1.25rem;
+  }
+
+  .info-header h3 {
+    font-size: 1.1rem;
+  }
+
+  .section-title {
+    font-size: 0.9rem;
+  }
+
+  .info-text {
+    font-size: 0.9rem;
+  }
+
+  .stats-mini {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .mini-stat-value {
+    font-size: 1.1rem;
+  }
+}
